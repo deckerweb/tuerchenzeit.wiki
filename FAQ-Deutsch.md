@@ -116,4 +116,3 @@ Ja. Unter „Popup und Button gestalten“ zeigt eine schematische Live-Vorschau
 ![Popup-Gestaltung vor dem Speichern prüfen](https://raw.githubusercontent.com/deckerweb/tuerchenzeit/main/docs/screenshots/popup-settings-de.jpg)
 
 *Die schematische Live-Vorschau zeigt Beispielinhalt und den Button; erst Speichern übernimmt Einstellungen in den Kalender.*
-

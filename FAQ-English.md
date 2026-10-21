@@ -116,4 +116,3 @@ Yes. Popup and button appearance includes a schematic live preview with sample c
 ![Preview popup styling before saving](https://raw.githubusercontent.com/deckerweb/tuerchenzeit/main/docs/screenshots/popup-settings-en.jpg)
 
 *The schematic preview shows sample content and the button; saving applies settings to the calendar.*
-
